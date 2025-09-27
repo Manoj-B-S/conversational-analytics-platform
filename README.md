@@ -130,6 +130,9 @@ The system understands various query types:
 - Explore detailed data tables
 - Understand data relationships
 
+## Output pictures
+<img width="1877" height="851" alt="Screenshot 2025-09-27 000646" src="https://github.com/user-attachments/assets/c3891a10-adb3-428d-84d9-5d1d10f06259" />
+
 ## 🔍 API Endpoints
 
 - `POST /upload` - Upload and process Excel files
